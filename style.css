@@ -1,0 +1,54 @@
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: whitesmoke;
+    font-size: 30px;
+}
+body {
+    background-color: rgb(31, 30, 30);
+}
+.box {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input_area{
+    border: 2px solid gray;
+    width: 300px;
+    height: 70px;
+    align-items: center;
+    border-radius: 20px;
+    font-size: 30px;
+    padding: 10px;
+    margin: 20px;
+    font-display: block;
+}
+.allButtons {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    grid-gap: 10px;
+    width: max-content;
+    margin: 50px auto;
+}
+
+button {
+    width: 70px;
+    height: 70px;
+    font-size: 20px;
+    cursor:pointer;
+    background-color:whitesmoke;
+    border-radius: 50px;
+}
+
+button:nth-last-child {
+    grid-column: span 2;
+}
+
+button:hover {
+    color: white;
+    background-color: rgb(24, 23, 23)
+}
+
